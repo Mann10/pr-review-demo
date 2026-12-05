@@ -1,5 +1,5 @@
 def calculate_discount(price, discount):
-    return price * (1 - discount)
+    return price * discount
 
 
 def final_price(price, discount):
